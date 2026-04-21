@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    @apply bg-bg text-gray-100 font-sans;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-surface; }
+  ::-webkit-scrollbar-thumb { @apply bg-border rounded-full; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent hover:bg-accent-glow text-white font-semibold px-4 py-2 rounded-xl transition-all duration-200 active:scale-95;
+  }
+  .btn-ghost {
+    @apply bg-transparent hover:bg-card text-gray-300 hover:text-white font-medium px-4 py-2 rounded-xl border border-border transition-all duration-200;
+  }
+  .btn-danger {
+    @apply bg-red-600 hover:bg-red-700 text-white font-semibold px-4 py-2 rounded-xl transition-all duration-200 active:scale-95;
+  }
+  .input {
+    @apply bg-card border border-border text-gray-100 rounded-xl px-4 py-3 w-full focus:outline-none focus:border-accent transition-colors placeholder-muted;
+  }
+  .card {
+    @apply bg-card border border-border rounded-2xl p-4;
+  }
+  .badge {
+    @apply text-xs font-semibold px-2 py-0.5 rounded-full;
+  }
+}

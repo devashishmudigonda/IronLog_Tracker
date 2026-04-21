@@ -1,0 +1,32 @@
+# ── Rust ────────────────────────────────────────────────
+backend/target/
+backend/**/*.rs.bk
+backend/Cargo.lock        # keep if you want reproducible builds; delete this line if so
+
+# ── SQLite database ──────────────────────────────────────
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# ── Environment secrets ──────────────────────────────────
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+# .env.example files are intentionally kept (no secrets)
+
+# ── Node / frontend ──────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── OS ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editors ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
